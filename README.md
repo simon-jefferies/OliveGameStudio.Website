@@ -76,3 +76,12 @@ Do not depend on the old Squarespace video CDN after cancelling the site.
 - `docs/assets/contact.js`: local email draft form (no external service)
 - `docs/assets/fonts/`: original-style fonts and license texts
 - `docs/assets/*.jpg`: locally recovered original artwork and preview stills
+
+## Apple Watch games
+
+| Game | Game page | Privacy policy |
+|---|---|---|
+| Tick, Tock, Jump! | `/ticktockjump/` | `/privacypolicyticktockjump/` |
+| Impact Defense | `/impactdefense/` | `/privacypolicyimpactdefense/` |
+
+Privacy policies describe the offline gameplay and local data handling in the game repositories reviewed on 28 December 2026. Confirm they match the distributed app builds before using the policy URLs in App Store Connect.
